@@ -1,5 +1,5 @@
 
-# **📌 Conformal-Prediction
+# 📌 Conformal-Prediction
 
 ## **1. 소개**
 이 프로젝트는 **InfoGAN과 CTGAN을 결합**하여 테이블 데이터(Tabular Data)를 효과적으로 생성하는 모델입니다.  
